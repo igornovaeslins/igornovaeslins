@@ -54,7 +54,6 @@ Methods: difference-in-differences, event study, spatial analysis, quasi-experim
 - Lins, I. N. *Redistributing policing and state lethality under criminal governance.*
 - Lins, I. N. *BOCEL: a dataset of seat occupancy and substitution in Brazilian elected office, 1998–2026.*
 - Lins, I. N., França, G. S., & Caldas, L. *The shades of waiting: the racial geography of delay in São Paulo's public transport.*
-- França, G. S., & Lins, I. N. *The crisis of the old and the rise of the new: the far right and the deinstitutionalization of the PSDB.*
 
 Published articles and chapters are on [my website](https://igornovaeslins.github.io/research.html).
 
