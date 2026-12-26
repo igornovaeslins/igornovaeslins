@@ -48,9 +48,9 @@ Methods: difference-in-differences, event study, spatial analysis, quasi-experim
 #### 📝 Working papers
 
 - Lins, I. N. *Who can compete under criminal governments? Political selection in local elections.* ABCP–Quaest Prize, 1st place. [SSRN](https://ssrn.com/abstract=6849338)
+- Albarracín, J., Barnes, N., & Lins, I. N. *Criminalized democracy: the electoral impact of Rio de Janeiro's drug trafficking gangs.*
 - Lins, I. N. *Voting under criminal governance: electoral mobilization by criminal organizations.* [SSRN](https://ssrn.com/abstract=6672040)
 - Lins, I. N. *The two accountings of gendered violence: criminal order, police legitimacy, and recorded violence in Chicago.* [SSRN](https://ssrn.com/abstract=6873281)
-- Albarracín, J., Barnes, N., & Lins, I. N. *Criminalized democracy: the electoral impact of Rio de Janeiro's drug trafficking gangs.* In preparation.
 - Lins, I. N. *Political-criminal capital: careers and electoral bases of criminalized politicians.*
 - Lins, I. N., & Maia, B. *Who may commit violence? Criminal governance and violence against women.*
 - Lins, I. N. *Redistributing policing and state lethality under criminal governance.*
