@@ -2,7 +2,7 @@
 
 Political scientist (PhD, University of Brasília). I study **criminal governance, elections, and gender-based violence** in Rio de Janeiro and Latin America — how armed territorial order reshapes who votes, who governs, and who absorbs violence. Quantitative and spatial, all in R.
 
-🔭 **Currently** a postdoctoral researcher at the Brazilian Center for Analysis and Planning (CEBRAP).
+🔭 **Currently** a criminal governance specialist at the Brazilian Federal Senate and a postdoctoral researcher at the Brazilian Center for Analysis and Planning (CEBRAP).
 
 🗳️ **In the news, October 2026.** My measurement of São Paulo's bus fleet on the runoff election day, built from SPTrans GPS records matched to polling places, was covered by [Folha de S.Paulo](https://www1.folha.uol.com.br/cotidiano/2026/10/justica-alertou-prefeitura-de-sp-sobre-exigencia-de-ampliar-onibus-meses-antes-da-eleicao.shtml), [O Globo](https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/28/domingo-do-segundo-turno-teve-bairros-de-sp-com-apenas-metade-da-frota-de-dias-uteis.ghtml), [BBC News Brasil](https://www.bbc.com/portuguese/articles/c64g13y5k303o), [Correio Braziliense](https://www.correiobraziliense.com.br/mundo/2026/10/7527776-por-que-o-stf-ordenou-prorrogar-votacao-por-duas-horas-e-o-que-dizem-os-juristas-sobre-medida.html) and [Metrópoles](https://www.metropoles.com/sao-paulo/periferias-onde-lula-venceu-sao-as-mais-afetadas-por-falta-de-onibus-em-sp).
 
@@ -40,6 +40,23 @@ mandatos <- bocel::bocel_ler("mandatos", versao = "1.2")
 - **State, police, and crime** — how who the state appoints to command the local police battalion shapes criminal territory and lethal violence.
 
 Methods: difference-in-differences, event study, spatial analysis, quasi-experimental designs — reproducible in R.
+
+---
+
+#### 📝 Working papers
+
+- Lins, I. N. *Who can compete under criminal governments? Political selection in local elections.* ABCP–Quaest Prize, 1st place. [SSRN](https://ssrn.com/abstract=6849338)
+- Lins, I. N. *Voting under criminal governance: electoral mobilization by criminal organizations.* [SSRN](https://ssrn.com/abstract=6672040)
+- Lins, I. N. *The two accountings of gendered violence: criminal order, police legitimacy, and recorded violence in Chicago.* [SSRN](https://ssrn.com/abstract=6873281)
+- Albarracín, J., Barnes, N., & Lins, I. N. *Criminalized democracy: the electoral impact of Rio de Janeiro's drug trafficking gangs.* In preparation.
+- Lins, I. N. *Political-criminal capital: careers and electoral bases of criminalized politicians.*
+- Lins, I. N., & Maia, B. *Who may commit violence? Criminal governance and violence against women.*
+- Lins, I. N. *Redistributing policing and state lethality under criminal governance.*
+- Lins, I. N. *BOCEL: a dataset of seat occupancy and substitution in Brazilian elected office, 1998–2026.*
+- Lins, I. N., França, G. S., & Caldas, L. *The shades of waiting: the racial geography of delay in São Paulo's public transport.*
+- França, G. S., & Lins, I. N. *The crisis of the old and the rise of the new: the far right and the deinstitutionalization of the PSDB.*
+
+Published articles and chapters are on [my website](https://igornovaeslins.github.io/research.html).
 
 ---
 
